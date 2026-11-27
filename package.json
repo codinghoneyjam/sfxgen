@@ -1,0 +1,15 @@
+{
+  "name": "cybersfx-mk-vii",
+  "workspaces": ["frontend", "backend"], 
+  "scripts": {
+    "dev-frontend": "npm run dev --prefix frontend",
+    "dev-backend": "npm run dev --prefix backend",
+    "dev": "node ./node_modules/concurrently/dist/bin/index.js \"npm run dev-frontend\" \"npm run dev-backend\"",
+    "demo": "npm run demo --prefix frontend",
+    "build:standalone": "npm run build:standalone --prefix frontend",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "latest"
+  }
+}
